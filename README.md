@@ -1,16 +1,94 @@
-# React + Vite
+# Sides of Us Website Redesign
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Business Background
 
-Currently, two official plugins are available:
+## Original Website
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+https://sidesofus.com/
 
-## React Compiler
+## Reasons for Redesign
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Technologies Used
 
-## Expanding the ESLint configuration
+- React
+- JavaScript
+- Vite
+- React Bootstrap
+- Bootswatch
+- React Router
+- CSS
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Website Routes
+
+- / - Home Page
+- /products - Products Page
+- /about - About Page
+- /contact - Contact Page
+
+## Reusable Components
+
+- Navbar.jsx
+- Footer.jsx
+- ProductCard.jsx
+
+## Website Features
+
+## Installation Guide for Windows
+
+1. Install Node.js and Git.
+2. Open Command Prompt.
+3. Clone the repository:
+
+```bash
+git clone https://github.com/01RF/sides-of-us-redesign.git
+```
+
+4. Navigate to the project folder:
+
+```bash
+cd sides-of-us-redesign
+```
+
+5. Install the dependencies:
+
+```bash
+npm install
+```
+
+6. Start the development server:
+
+```bash
+npm run dev
+```
+
+7. Open the local URL displayed in the terminal.
+
+## Installation Guide for Mac
+
+1. Install Node.js and Git.
+2. Open Terminal.
+3. Clone the repository:
+
+```bash
+git clone https://github.com/01RF/sides-of-us-redesign.git
+```
+
+4. Navigate to the project folder:
+
+```bash
+cd sides-of-us-redesign
+```
+
+5. Install the dependencies:
+
+```bash
+npm install
+```
+
+6. Start the development server:
+
+```bash
+npm run dev
+```
+
+7. Open the local URL displayed in the terminal.
